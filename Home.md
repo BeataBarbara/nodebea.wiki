@@ -1,3 +1,3 @@
-Welcome to the ngblog wiki!
+Welcome to the nodebea wiki!
 
 
